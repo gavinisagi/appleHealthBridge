@@ -1,0 +1,24 @@
+name: iOS CI
+
+on:
+  pull_request:
+    branches: [dev]
+  push:
+    # Verify the initial candidate while dev is still an empty baseline.
+    branches: [dev, initial/ios-prototype]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: iOS build
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build HealthRelay for iOS
+        run: >
+          xcodebuild -project HealthRelay.xcodeproj -scheme HealthRelay
+          -configuration Debug -destination 'generic/platform=iOS'
+          -derivedDataPath "$RUNNER_TEMP/HealthRelayDerivedData"
+          CODE_SIGNING_ALLOWED=NO build

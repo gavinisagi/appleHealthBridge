@@ -1,0 +1,172 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A009 /* HealthRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = A005 /* HealthRelay.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A005 /* HealthRelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthRelay.swift; sourceTree = "<group>"; };
+		A006 /* HealthRelay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = HealthRelay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A002 = {
+			isa = PBXGroup;
+			children = (
+				A005 /* HealthRelay.swift */,
+				A003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A006 /* HealthRelay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A004 /* HealthRelay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A011 /* Build configuration list for PBXNativeTarget "HealthRelay" */;
+			buildPhases = (
+				A007 /* Sources */,
+				A008 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HealthRelay;
+			productName = HealthRelay;
+			productReference = A006 /* HealthRelay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A010 /* Build configuration list for PBXProject "HealthRelay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A002;
+			productRefGroup = A003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A004 /* HealthRelay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A009 /* HealthRelay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+			};
+			name = Debug;
+		};
+		A013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+			};
+			name = Release;
+		};
+		A014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSHealthShareUsageDescription = "Read selected health records for your daily export."; CODE_SIGN_ENTITLEMENTS = HealthRelay.entitlements; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.HealthRelay;
+				PRODUCT_NAME = HealthRelay;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		A015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSHealthShareUsageDescription = "Read selected health records for your daily export."; CODE_SIGN_ENTITLEMENTS = HealthRelay.entitlements; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.HealthRelay;
+				PRODUCT_NAME = HealthRelay;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A010 /* Build configuration list for PBXProject "HealthRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A012 /* Debug */,
+				A013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A011 /* Build configuration list for PBXNativeTarget "HealthRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A014 /* Debug */,
+				A015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A001 /* Project object */;
+}
