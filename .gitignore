@@ -1,0 +1,11 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+private/
+*.sqlite*
+*.db
+*.log
+*.mobileprovision
+*.p12
